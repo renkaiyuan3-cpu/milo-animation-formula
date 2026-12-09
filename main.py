@@ -11,7 +11,7 @@ LOCK (paste verbatim into every prompt): "Milo, small orange tabby kitten, amber
 TEMPLATE: "[LOCK] [ACTION], rainy old-town street at dusk, wet cobblestones, glowing paper lanterns, [CAMERA], rain steady, lantern hum 220Hz, erhu+piano 60bpm."
 WORKFLOW: 1) 6-scene storyboard 2) stills first (image gen, --style raw) 3) image-to-video 5s/scene (Kling 2.1, CFG 0.6, motion 4) 4) Topaz 4K upscale 5) DaVinci grade+mix, loudness -16 LUFS.
 SCENES: 1) Milo shelters under eave, rain, wide shot 2) notices lantern, slow push-in 3) paws at lantern, close-up, hum rises 4) lantern lights, warm glow on fur 5) Milo carries lantern home, tracking shot 6) window glow, bell chimes, fade.
-AUDIO LOCK: rain -18dB every scene; hum only under lantern shots; no dialogue; same music bed throughout."""
+AUDIO LOCK: rain -18dB every scene; hum only under lantern shots; no dialogue; same music bed throughout. NEG: no extra limbs, no text."""
 
 
 def main() -> None:
